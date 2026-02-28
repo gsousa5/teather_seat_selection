@@ -51,11 +51,15 @@ Alternatively, if you use VS Code, right-click index.html and select "Open with 
 📁 Project Structure
 Plaintext
 /
+
 ├── index.html        # Main HTML structure and UI skeleton
+
 ├── style.css         # Styling, dark mode theme, and layout rules
+
 └── script.js         # Seat generation, event listeners, and state logic
 
 🤝 How to Contribute
+
 To propose features, fix bugs, or improve documentation, follow standard open-source protocols:
 
 Fork the Project
